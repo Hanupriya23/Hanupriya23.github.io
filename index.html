@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tulluri Hanupriya | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+/* Navigation */
+header {
+    background: #151f38;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px #0005;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #8b9cff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #55d6be;
+}
+
+/* Home */
+#home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 8%;
+    background: linear-gradient(135deg,#101a35,#202c50);
+}
+
+.home-content h3 {
+    color: #55d6be;
+    font-size: 22px;
+}
+
+.home-content h1 {
+    font-size: 52px;
+    margin: 15px 0;
+}
+
+.home-content h1 span {
+    color: #8b9cff;
+}
+
+.home-content p {
+    color: #c2cbe0;
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    margin: 12px 7px;
+    background: #8b9cff;
+    color: #0b1020;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #55d6be;
+    transform: translateY(-4px);
+}
+
+/* General Sections */
+section {
+    padding: 75px 9%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 34px;
+    color: #8b9cff;
+    margin-bottom: 35px;
+}
+
+section p {
+    color: #c2cbe0;
+    line-height: 1.8;
+}
+
+/* Cards */
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #17223b;
+    padding: 25px;
+    margin: 18px auto;
+    border-radius: 12px;
+    border: 1px solid #354365;
+    transition: 0.3s;
+    max-width: 750px;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #55d6be;
+}
+
+.card h3 {
+    color: #55d6be;
+    margin-bottom: 10px;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills span {
+    background: #17223b;
+    border: 1px solid #8b9cff;
+    padding: 13px 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: #8b9cff;
+    color: #0b1020;
+}
+
+/* Contact */
+.contact-box {
+    background: #17223b;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 2.5;
+}
+
+.contact-box a {
+    color: #55d6be;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background: #151f38;
+    padding: 25px;
+    text-align: center;
+    color: #c2cbe0;
+}
+
+/* Responsive */
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+<nav>
+    <div class="logo">Hanupriya.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- Home Section -->
+<section id="home">
+<div class="home-content">
+
+    <h3>Hello, Welcome to My Portfolio</h3>
+
+    <h1>I'm <span>Tulluri Hanupriya</span></h1>
+
+    <h3>B.Tech Student | Internet of Things</h3>
+
+    <p>
+        I am an aspiring technology professional interested
+        in Python, Internet of Things and problem-solving.
+        I love learning new technologies and developing
+        innovative projects.
+    </p>
+
+    <a href="#about" class="btn">About Me</a>
+    <a href="#contact" class="btn">Contact Me</a>
+
+</div>
+</section>
+
+<!-- About -->
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+I am pursuing B.Tech in Internet of Things at
+Seshadri Rao Gudlavalleru Engineering College.
+
+I have knowledge of Python, HTML, SQL and IoT.
+I completed internships in Artificial Intelligence,
+Machine Learning and Internet of Things.
+
+My objective is to begin my career in a
+growth-oriented organization where I can apply
+my skills and continuously learn new technologies.
+</p>
+
+</div>
+</section>
+
+<!-- Education -->
+<section id="education">
+<div class="container">
+
+<h2 class="section-title">My Education</h2>
+
+<div class="card">
+<h3>B.Tech - Internet of Things</h3>
+<p>Seshadri Rao Gudlavalleru Engineering College</p>
+<p>2023 - Present | CGPA: 8.19/10 (Pursuing)</p>
+</div>
+
+<div class="card">
+<h3>Intermediate</h3>
+<p>Sri Padmavathi Junior College, Ongole</p>
+<p>2021 - 2023 | 93.9%</p>
+</div>
+
+<div class="card">
+<h3>SSC</h3>
+<p>Happy Kids High School, Kondapi</p>
+<p>2021 | 584 Marks</p>
+</div>
+
+</div>
+</section>
+
+<!-- Internships -->
+<section id="internships">
+<div class="container">
+
+<h2 class="section-title">Internships</h2>
+
+<div class="card">
+<h3>SmartBridge - AI/ML Internship</h3>
+<p>
+Gained practical knowledge of Artificial Intelligence
+and Machine Learning concepts and applications.
+</p>
+</div>
+
+<div class="card">
+<h3>SkillDzire - IoT Internship</h3>
+<p>
+Gained practical knowledge of IoT concepts,
+connected devices, sensors and applications.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+<div class="container">
+
+<h2 class="section-title">My Projects</h2>
+
+<div class="card">
+<h3>IoT-Based Car Safety Management</h3>
+<p>
+Developed an IoT-based system to improve vehicle
+safety by monitoring driving conditions.
+</p>
+</div>
+
+<div class="card">
+<h3>IoT-Based Smart Energy Meter</h3>
+<p>
+Developed an IoT-based smart energy meter
+to monitor electricity consumption in real time.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+<div class="container">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+<span>Python</span>
+<span>HTML</span>
+<span>SQL</span>
+<span>IoT Basics</span>
+<span>Excel Basics</span>
+<span>Git</span>
+<span>GitHub</span>
+<span>VS Code</span>
+<span>OOP</span>
+<span>Computer Networks</span>
+</div>
+
+</div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications">
+<div class="container">
+
+<h2 class="section-title">Certifications</h2>
+
+<div class="card">
+<h3>Smart Grids: Basics to Advanced Technologies</h3>
+<p>NPTEL Certification</p>
+<p>
+Learned smart grid concepts, renewable energy
+integration and modern power system applications.
+</p>
+</div>
+
+<div class="card">
+<h3>Human-Computer Interaction</h3>
+<p>NPTEL Certification</p>
+<p>
+Learned user-centered design, usability and
+user-friendly interface development.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- Strengths -->
+<section id="strengths">
+<div class="container">
+
+<h2 class="section-title">My Strengths</h2>
+
+<div class="skills">
+<span>Quick Learner</span>
+<span>Teamwork</span>
+<span>Communication Skills</span>
+<span>Self-Motivated</span>
+<span>Hardworking</span>
+</div>
+
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<div class="container">
+
+<h2 class="section-title">Contact Me</h2>
+
+<div class="contact-box">
+
+<p>Email:
+<a href="mailto:hanupriya02@gmail.com">
+hanupriya02@gmail.com
+</a>
+</p>
+
+<p>Phone:
+<a href="tel:+916302376797">
++91 6302376797
+</a>
+</p>
+
+<p>LinkedIn:
+<a href="https://www.linkedin.com/in/tulluri-hanupriya-a78634359"
+target="_blank">
+My LinkedIn Profile
+</a>
+</p>
+
+<p>GitHub:
+<a href="https://github.com/Hanupriya23"
+target="_blank">
+My GitHub Profile
+</a>
+</p>
+
+<p>Location: Nethivaripalem, Andhra Pradesh</p>
+
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>
+© <span id="year"></span> Tulluri Hanupriya.
+All Rights Reserved.
+</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+console.log("Welcome to Hanupriya's Portfolio!");
+</script>
+
+</body>
+</html>
